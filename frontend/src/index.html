@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HelpDesk</title>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>HelpDesk</h1>
+      <button class="add-ticket-btn">Добавить тикет</button>
+    </div>
+    
+    <div class="tickets-list" id="tickets-list">
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal">
+      <h2 class="modal-title" id="modal-title"></h2>
+      
+      <div class="modal-body">
+        <label>Краткое описание</label>
+        <input type="text" id="ticket-name" class="modal-input">
+        
+        <label>Подробное описание</label>
+        <textarea id="ticket-description" class="modal-input" rows="4"></textarea>
+      </div>
+      
+      <div class="modal-buttons">
+        <button class="cancel-btn" id="modal-cancel">Отмена</button>
+        <button class="ok-btn" id="modal-ok">Ок</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="delete-modal-overlay">
+    <div class="modal">
+      <h2>Удалить тикет</h2>
+      <p>Вы уверены, что хотите удалить тикет? Это действие необратимо.</p>
+      
+      <div class="modal-buttons">
+        <button class="cancel-btn" id="delete-cancel">Отмена</button>
+        <button class="ok-btn" id="delete-ok">Ок</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
