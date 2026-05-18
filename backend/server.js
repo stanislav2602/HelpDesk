@@ -64,7 +64,8 @@ app.all('/', (req, res) => {
       return t;
     });
     
-    return res.json({ success: true });
+    const updated = tickets.find(t => t.id == id);
+    return res.json(updated);
   }
   
   if (method === 'deleteById') {
